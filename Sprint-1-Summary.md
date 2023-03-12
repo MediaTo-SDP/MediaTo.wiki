@@ -1,7 +1,4 @@
-# Summary for sprint 1
-
 ## Simone (Scrum Master)
-
 
 
 ## Overall team
