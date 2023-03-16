@@ -1,4 +1,7 @@
 ## Simone (Scrum Master)
+For my task of showing a collection of movies on the profile, I should have started thinking about how it would be connected to other tasks way earlier. Because the specifics were not clear yet and it depended on other tasks, I left that point way too open and noticed only too late that the layout I implemented was not going to work.
+
+I also underestimated the tasks of displaying a list of movies that come from an api and adding to that list based on the what the user clicks in another fragment a lot. For next time I need to read some documentation about how to do this in a clean way.
 
 
 ## Overall team
