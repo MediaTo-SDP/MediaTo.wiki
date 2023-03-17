@@ -20,6 +20,8 @@ In addition, I did not complete the task involving Hilt, since I did not find it
 ## Pierre-Hadrien
 This week, I was able to take care of both my tasks. I implemented the authentication page using the bootcamp authentication part, but this time adding tests, which took a very large part of my time this sprint. Also, I created the rating page when adding an item to the profile's collections, allowing users to rate and comment it; tests for this activity where also implemented. 
 
-## Mariem 
-I worked on defining the model used to represent different entities in the system (users, collections, media etc...) as well as the database interface and the different methods we can use to interact with it both for data and profile pictures (which are using a realtime database and a google storage one respectively). We can now add a new user, set their profile picture, retrieve that data and add new collections. 
+#Mariem 
+I worked on defining the model used to represent different entities in the system (users, collections, media etc...) as well as the database interface and the different methods we can use to interact with it both for data and profile pictures (which are using a realtime database and a google storage one respectively). 
 
+## Stuart
+During this sprint I was able to implement the new profile page without to much problem because I used external librabies found on github under Apache License. But it was different for the tests, I still didn't find a way to test the profile picture picker and my last PR didn't pass Cirrus CI for an unknown reason. And I also made the link between the authentification page and new profile page. And I didn't start my other task because it was too much for me.
