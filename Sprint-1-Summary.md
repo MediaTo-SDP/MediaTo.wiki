@@ -26,5 +26,5 @@ I worked on defining the model used to represent different entities in the syste
 ## Stuart
 During this sprint I was able to implement the new profile page without to much problem because I used external librabies found on github under Apache License. But it was different for the tests, I still didn't find a way to test the profile picture picker and my last PR didn't pass Cirrus CI for an unknown reason. And I also made the link between the authentification page and new profile page. And I didn't start my other task because it was too much for me.
 
-##Benoit
+## Benoit
 This sprint I created the search menu that can handle user interaction. What I started working on but wasn t able to complete is to list-display the results for a given search querry. For now the layout was tested with a "local database". The search bar isn't yet linked with firebase user-requesting or an API.
