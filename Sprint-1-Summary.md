@@ -17,3 +17,6 @@ I implemented the API from TheMovieDB. I thought that it would take me a little 
 
 In addition, I did not complete the task involving Hilt, since I did not find it very useful and seems to take lot's of time to completely understand how it is supposed to work.
 
+## Pierre-Hadrien
+This week, I was able to take care of both my tasks. I implemented the authentication page using the bootcamp authentication part, but this time adding tests, which took a very large part of my time this sprint. Also, I created the rating page when adding an item to the profile's collections, allowing users to rate and comment it; tests for this activity where also implemented. 
+
