@@ -20,3 +20,6 @@ In addition, I did not complete the task involving Hilt, since I did not find it
 ## Pierre-Hadrien
 This week, I was able to take care of both my tasks. I implemented the authentication page using the bootcamp authentication part, but this time adding tests, which took a very large part of my time this sprint. Also, I created the rating page when adding an item to the profile's collections, allowing users to rate and comment it; tests for this activity where also implemented. 
 
+#Mariem 
+I worked on defining the model used to represent different entities in the system (users, collections, media etc...) as well as the database interface and the different methods we can use to interact with it both for data and profile pictures (which are using a realtime database and a google storage one respectively). 
+
