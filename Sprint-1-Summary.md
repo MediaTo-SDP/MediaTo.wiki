@@ -10,4 +10,10 @@ Before everyone starts their work, create blank fragments or activities for all 
 
 We should define dependencies among tasks better. If a dependecy is detected, we should first define interfaces with functions before the actual implementation is done. This way everyone can start working and it will be easier to connect the parts at the end of the sprint. It is also good for testing, as for example a mock database can be created with the same interface.
 
-When doing the sprint planning, we should split tasks into more parts. Because some tasks were complex and took a long time to complete, we could mark almost no task as fully done after the first week. This makes it hard to see the current progress. It would also be good to do more pull request that are associated with smaller tasks instead of huge pull requests that are complex and take a long time to review. Particularly, we should define tasks that are about connecting the work done by different people, because this actually took a significant amount of time and was not included in our first sprint planning.
+When doing the sprint planning, we should split tasks into more parts. Because some tasks were complex and took a long time to complete, we could mark almost no task as fully done after the first week. This makes it hard to see the current progress. It would also be good to do more pull request that are associated with smaller tasks, instead of huge pull requests that are complex and take a long time to review. Particularly, we should define tasks that are about connecting the work done by different people, because this actually took a significant amount of time and was not included in our first sprint planning.
+
+## Michael
+I implemented the API from TheMovieDB. I thought that it would take me a little bit more time as the API bootcamp. But I forgot that every API call should be provided in an asynchronous code. In addition, the API that I needed to implement is way more complex than the one in the bootcamp. This led to heavy underestimation of the time needed to implement this API. Next Sprint I plan two implement a new API, and this should be faster now all the architecture is ready. 
+
+In addition, I did not complete the task involving Hilt, since I did not find it very useful and seems to take lot's of time to completely understand how it is supposed to work.
+
