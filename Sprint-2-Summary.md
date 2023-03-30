@@ -15,3 +15,8 @@ This sprint I got all my assigned tasks done. Creating the multiple collections 
 This sprint I finished implementing the Search Menu with the ability to search for Movies. 
 The search results are successfully displayed as a grid of movies and when we click on an item we are brought to the movie reviewer.
 But time went short, and I wasn't able to implement tests. 
+
+## Michael
+This sprint, I created an activity to be able to show the Movie API. I also implemented the book API but faced few problems. The larger was to find a good API. The first three ones had very big issue, and it took me time to pick the best one (Google Book)(4 hours). This one only provides very small pictures, so I also needed to find a workaround to have poster size covers(2.5 hours). I also implemented the part to showcase the book api.
+
+During the last hours of the sprint (the testing part) of the book API, I faced issues to be able to load large strings in order to test the book API (it took me more than 3 hours). I could therefor not debug it and have a fully working book api.
