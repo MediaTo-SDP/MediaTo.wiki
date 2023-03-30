@@ -1,6 +1,5 @@
 ## Overall team 
-This sprint witnessed a steady development of existing features (eg: collections, login, api) and the implementation of new features (eg: follower/following system, search). We also changed the standup meetings date to be held during the beginning of the week so that we can coordinate our work properly which helped. However, some tasks were not done on time which caused some team members (depending on those) to be blocked.  
-Another notable development that happened this sprint is the increase in test coverage. 
+This sprint witnessed a steady development of existing features (eg: collections, login, api) and the implementation of new features (eg: follower/following system, search). Another notable development that happened this sprint is the increase in test coverage. When it comes to the organization, we changed the standup meetings to be held during the beginning of the week so that we can coordinate our work properly which helped. However, some tasks were not done on time which caused some team members (depending on those) to be blocked.  
 
 ## Mariem (Scrum Master)
 For this sprint, I continued working on the Database. I implemented the followers system on the database by adding methods for following and unfollowing users. I also added methods to interact with collections on the database (removing, retrieving) and with the collections items (adding them).
