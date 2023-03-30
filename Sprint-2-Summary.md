@@ -10,3 +10,8 @@ This sprint was much more reasonable for me compared to the first one since I no
 
 ## Simone
 This sprint I got all my assigned tasks done. Creating the multiple collections task was easier than the single collection task since I was already used to the view models and adapters. Next time I should read the documentation more carefully at the start, so I do not to lose time on issues that could be avoided. I also get sidetracked sometimes trying to fix minor things before I actually finish the main task, and I should try to be more focused.
+
+## Benoît 
+This sprint I finished implementing the Search Menu with the ability to search for Movies. 
+The search results are successfully displayed as a grid of movies and when we click on an item we are brought to the movie reviewer.
+But time went short, and I wasn't able to implement tests. 
