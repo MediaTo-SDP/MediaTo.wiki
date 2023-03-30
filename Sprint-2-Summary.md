@@ -7,3 +7,6 @@ In that context, I had to do some refactoring on the model since I realized that
 Another task I had was increase the test coverage for the database and certain model / format classes. 
 
 This sprint was much more reasonable for me compared to the first one since I now understand better how Firebase and emulator testing works and managed to make better time estimates.
+
+## Simone
+This sprint I got all my assigned tasks done. Creating the multiple collections tasks was easier than the single collection tasks since I was already used to the view models and adapters. Next time I should read the documentation more carefully at the start, not to lose time on issues that could be avoided. I also get sidetracked sometimes trying to fix minor things before I actually finish the main task, and I should try to be more focused.
