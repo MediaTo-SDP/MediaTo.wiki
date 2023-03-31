@@ -21,5 +21,10 @@ This sprint, I created an activity to be able to show the Movie API. I also impl
 
 During the last hours of the sprint (the testing part) of the book API, I faced issues to be able to load large strings in order to test the book API (it took me more than 3 hours). I could therefor not debug it and have a fully working book api.
 
-# Pierre-Hadrien
+## Pierre-Hadrien
 During this sprint I was able to implement a login for existing users, in order for them to access their MediaTo profile, since the login page used to always redirect you to a profile creation page. I also managed, with Benoit, to link to the movie grading and review part to the profile, that is being able to add reviews of movies to your profile page. Unfortunately, I was not able to create tests for this tasks, and I will do so begining of next sprint. I also plan on fixing bugs I was assigned too, as well as making an off-line login, so that users can access their profile without having to login every time they reopen the app.
+
+## Stuart
+This sprint my mission was implemented the user search to be able to see their profile and follow/unfollow them. During the implementation of the user search, I hit a wall named "Firebase doesn't have any search engine" therefore at the end I was able to only do a simple user search where you need to input the exact username to find it. And I will use a third part search engine like Algolia during the next sprint. 
+
+Otherwise I was able to add the functionality of follow and unfollow user. There is also now the possibility to display all the following in a list by clicking on the button "Following" of the profile. And this task was easy to implement because I just had to make my code for the user search generic to reuse some part.
