@@ -4,3 +4,5 @@
 ## Michael (Scrum Master)
 
 ## Simone
+
+## Pierre-Hadrien
