@@ -2,6 +2,8 @@
   
 
 ## Michael (Scrum Master)
+During this sprint, I finished to implement the book API and the testing of it (which took me quite a while). I also started implementing the Room Cache.
+Since we decided to store everything, the expectation about timings where way too low. I also needed to take a lot of time to understand exactly how Room works, since in the Bootcamp we only had a single trivial entity. Technically the room cache creation is done. But I am facing quite a few problems, starting with how to pass the database to the different fragments. I also added more than a half of the entities. Note that all the work on the Room cache is not merged yet since it is very incomplete. The daos are created with their basic functionnalities, but since Room uses SQL, we will need some more advanced ones which will be available next sprint.
 
 ## Simone
 This sprint was pretty good in terms of planning. There was one task that I did not complete, but it was a bugfix that did not have high priority. Next sprint I should plan a little bit more time for my tasks, and then my accuracy in predicting time for tasks would be pretty good.
