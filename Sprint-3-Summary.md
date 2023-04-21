@@ -16,3 +16,6 @@ During this sprint, I started working on the location feature. I implemented the
 
 ## Benoit
 During this sprint, I started working on the nearby user feature. For this I added the GPS location permission request after login and the location listener in order to send the user location to firebase for one of the two event : a certain time passed since the user is using the app or the user location changed by a certain distance.
+
+## Stuart
+During this sprint, I add the MyFollowers page accessible from the profile page and the a better search user. Otherwise I failed to finish the task to be able to open the Read Only profile page of the other user. Because I found a major bug that allow me to connect to any user and change their collection, followings and followers. And Because of that I wasn't able to increase the tests.
