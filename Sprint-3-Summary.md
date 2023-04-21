@@ -13,3 +13,6 @@ During this sprint, I was able to implement all my tasks. My first one was to fi
 
 ## Mariem 
 During this sprint, I started working on the location feature. I implemented the necessary database methods for it (searching for nearby user and updating the location). I also started working on my third and last task for regularly determining the users' location and uploading it to the database but it was a bit more complicated than I thought since I didn't have previous experience with services and authorizations so reading the documentation and trying things out took more time. I therefore decided to continue working on that task during the next sprint. 
+
+## Benoit
+During this sprint, I started working on the nearby user feature. For this I added the GPS location permission request after login and the location listener in order to send the user location to firebase for one of the two event : a certain time passed since the user is using the app or the user location changed by a certain distance.
