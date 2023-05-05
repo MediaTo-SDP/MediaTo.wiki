@@ -7,3 +7,6 @@ One difficulty I had was understanding how services work which is the reason why
 
 ## Simone 
 This sprint I am happy with my plannig and progress. I finished my tasks and had time left to help Benoit complete his tasks. The issues of invalid data being uploaded to the database and making the app crash seem resolved now. Also some tests were not cleaning up after using the database emulator and affecting other tests. Overall the app is more stable, finally has the collection feature fully implemented, and the tests are more clean. In the future we would be more aware that changing data types of data in the database can have a big impact, like the problem we had that made the app crash.
+
+## Michael
+This sprint I worked on the caching system. Although, I am almost done with my tasks, I have a bug that prevents me from extracting data from the cache. This bug appeared around my 7th hour of work, and I spent a full day trying to solve it. Once this bug is solved, I just need to test the cache and my tasks for this sprint will be done.
