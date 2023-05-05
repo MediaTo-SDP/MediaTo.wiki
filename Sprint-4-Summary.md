@@ -10,3 +10,7 @@ This sprint I am happy with my plannig and progress. I finished my tasks and had
 
 ## Michael
 This sprint I worked on the caching system. Although, I am almost done with my tasks, I have a bug that prevents me from extracting data from the cache. This bug appeared around my 7th hour of work, and I spent a full day trying to solve it. Once this bug is solved, I just need to test the cache and my tasks for this sprint will be done.
+
+
+## Stuart
+This sprint I worked on linking the user card to the readonly profile. It took a lot of time to resolve the bug of being able to connect to other user account. And I also add more tests.
