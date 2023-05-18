@@ -6,3 +6,6 @@ During this sprint, I continued working on the feed feature. I implemented the f
 
 ## Pierre-Hadrien
 During this sprint, I implemented the trailer feature. This allows user to view the trailer of the movie they are currently reviewing by clicking on the photo of the movie, which opens the trailer. This required me to learn how to use the youtube api in order to search and display the right video. This task took most of my time since it was the biggest. My second task was to remove the user search feature when searching for a media the user wants to review, as well as removing the music button in all search menus. This sprint went smoothly, and I mostly worked during the first week to take some lead on the work, since I had other obligations during the second week, during which I therefore only did code reviews having completed all my tasks. 
+
+## Simone
+This sprint, one of my tasks took significantly longer than I expected. Downloading the collections from the database instead of having a default collection caused some UI tests to fail that had to be fixed. One other task, deleting collections, went well, but I ended up not having enough time to do my last task.
