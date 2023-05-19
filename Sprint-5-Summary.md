@@ -9,3 +9,7 @@ During this sprint, I implemented the trailer feature. This allows user to view 
 
 ## Simone
 This sprint, one of my tasks took significantly longer than I expected. Downloading the collections from the database instead of having a default collection caused some UI tests to fail that had to be fixed. One other task, deleting collections, went well, but I ended up not having enough time to do my last task.
+
+## Michael
+This sprint I spent a lot of time finding and fixing strange errors that were not reported. I spent 6 hours during the first week for my first task (having a working cache) and 10+ hours during the second week to add this cache to the search engine. During the second week I also spent a couple of hours on the first task. 
+My main problem  for the second task is that the cache only returns lists in a LiveData, this is pretty annoying since we need to observe them and break the observer at the right time. 
