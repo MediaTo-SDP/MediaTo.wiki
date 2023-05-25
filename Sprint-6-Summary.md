@@ -1,7 +1,7 @@
 ## Mariem (Scrum Master)
-During this short sprint, we finished implementing the last important features (commenting system, default collection, movie filtering) and did a lot of important bug fixing and UI polishing. The app now looks much better and usable by actual users. _ajouter partie jeudi soir_
+During this short sprint, we finished implementing the last important features (commenting system, default collection, movie filtering) and did a lot of important bug fixing and UI polishing. The app now looks much better and usable by actual users. The offline mode was also implemented. We can now use the app offline: View our profile and collections / reviews as well as a cached version of all the feeds. We can also interact with review posts and add reviews and collections which will be uploaded to the database when the app is back online. I think that the app is fairly complete now and that the last week will entirely be dedicated to preparing the video and the demo. 
 
-On my side, I mainly worked on the backend side of the commenting system. I also fixed a couple of UI bugs to improve the usability of the app. 
+On my side, I mainly worked on the backend side of the commenting system. I also fixed a couple of UI bugs to improve the usability of the app. As the scrum master, I had to do a lot of coordination work to make sure that this week results in the most complete possible version of the app. 
 
 # Pierre-Hadrien
 
