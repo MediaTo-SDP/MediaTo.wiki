@@ -14,3 +14,6 @@ During this sprint I mostly did bug fixes and add the UI to filter top movies. I
 
 During this sprint, I worked on the offline cache (offline mode). I first tried to use Room to do so, before noticing that firebase had an automatic cache that was enable by default. Since I had already spent a lot of time on the room cache, I just added the firebase one without having the time to remove the current waiting time on the cache of firebase.
 I also spent a lot of time to have a working CI. 
+
+## Simone
+This sprint I implemented the commenting system together with Mariem. The task went as planned, with the experience gained during the semester the task was done in a reasonable time. However there were issues with the CI. Tests that passed in local for some reason did not on the CI, maybe because the emulator there is a different version. Screen size of the emulator should not be the problem anymore since we fixed that. Together with the ususal problems with th CI (it randomly gets stuck on setup steps or fails tests) this caused me to lose some time.
