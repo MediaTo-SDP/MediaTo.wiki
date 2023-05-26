@@ -6,3 +6,6 @@ On my side, I mainly worked on the backend side of the commenting system. I also
 # Pierre-Hadrien
 
 During this sprint I tried to help Michael implementing the offline cache but I was unsucessful in my tasks. This is due in majority to my lack of understanding how the room cache worked, and I wasn't able to understand how I had to implement the features I had to. Nevertheless, those features were never implemented since they weren't needed, and instead during this sprint I worked on disabling some of the app's features when in offline mode, as well as displaying different toasts to the user. 
+
+# Stuart
+During this sprint I mostly did bug fixes and add the UI to filter top movies. I fixed the problem with follow/unfollow that allows you to modify the following of an other user, the problem of the review hides behind the keyboard, the problem of when you were editing your profile picture only in local and not uploading on firebase. I also add a default collection Favorite to allows us to quickly add them to it when searching directly from the search page.
